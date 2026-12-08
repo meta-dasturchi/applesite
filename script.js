@@ -15,7 +15,7 @@ const CATEGORIES = [
 
 const PRODUCTS = [
   // ---------- iPhone ----------
-  { id: 1, cat: "iphone", name: "iPhone 17 Pro", tag: "Eng kuchli Pro", badge: "Yangi", price: 14990000,
+  { id: 1, cat: "iphone", name: "iPhone 16 Pro", tag: "Eng kuchli Pro", badge: "Yangi", price: 14990000,
     img: CDN + "iphone-16-pro-finish-select-202409-6-3inch-deserttitanium?wid=800&hei=800&fmt=png-alpha",
     colors: ["#c8b39b", "#3c3c3d", "#e3e4e5", "#bfbab1"],
     specs: ["6.3\" Super Retina XDR, ProMotion 120Hz", "A19 Pro chip", "48MP Pro kamera tizimi", "256 GB dan boshlab", "Titan korpus"] },
